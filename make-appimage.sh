@@ -18,8 +18,6 @@ export DEPLOY_P11KIT=1
 quick-sharun \
 	/usr/bin/prusa-slicer* \
 	/usr/share/PrusaSlicer \
-	/usr/lib/libnss_myhostname.so* \
-	/usr/lib/libnss_mdns4_minimal.so* \
 	/usr/lib/gio/modules/libgio*.so*
 # Additional changes can be done in between here
 
